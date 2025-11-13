@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>complete Responsive Library website Design Tutorial</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+    
+    <!-- custom css file link> -->
+    <link rel="stylesheet" href="style6.css">
+</head>
+<body>
+    
+<!-- header section starts -->
+<header class="header">
+    <a href="#" class="logo"> <i class="fas fa-book-mark"></i>StarSky Library</a>
+
+    <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#features">features</a>
+        <a href="#TypeofBook">TypeofBook</a>
+        <a href="#categories">categories</a>
+        <a href="#review">review</a>
+        <a href="#blogs">blogs</a>
+    </nav>
+
+    <div class="icons">
+        <div class="fas fa-bars" id="menu-btn"></div>
+        <div class="fas fa-search" id="search-btn"></div>
+        <div class="fas fa-shopping-cart" id="cart-btn"></div>
+        <div class="fas fa-user" id="login-btn"></div>
+    </div>
+
+    <form action="" class="search-form">
+        <input type="search" id="search-box" placeholder="search here....">
+        <label for="search-box" class="fas fa-search"></label>
+    </form>
+
+    <div class="shopping-cart">
+        <div class="box">
+            <i class="fas fa-trash"></i>
+            <img src="book1.jpg" alt="">
+            <div class="content">
+                <h3>Bhagvat Gita</h3>
+                <span class="price">364 rup</span>
+                <span class="quantity">qty : 1</span>
+            </div>
+        </div>
+        <div class="box">
+            <i class="fas fa-trash"></i>
+            <img src="book2.jpg" alt="">
+            <div class="content">
+                <h3>Dharma Shastra</h3>
+                <span class="price">250 rup</span>
+                <span class="quantity">qty : 1</span>
+            </div>
+        </div>
+        <div class="box">
+            <i class="fas fa-trash"></i>
+            <img src="book3.webp" alt="">
+            <div class="content">
+                <h3>Shivaji ni Shoryagatha</h3>
+                <span class="price">335 rup</span>
+                <span class="quantity">qty : 1</span>
+            </div>
+        </div>
+        <div class="total">total : 949/- rup</div>
+        <a href="#" class="btn">checkout</a>
+    </div>
+    
+    <form action="" class="login-form">
+        <h3>login now</h3>
+        <input type="email" placeholder="your email" class="box">
+        <input type="password" placeholder="your password" class="box">
+        <p>forget your password <a href="#">click here</a></p>
+        <p>don't have an account <a href="#">create now</a></p>
+        <input type="submit" value="login now" class="btn">
+    </form>
+
+    
+</header>
+
+<!-- header section ends -->
+
+<!-- home section starts -->
+
+<section class="home" id="home">
+
+    <div class="content">
+        <h3>A library is not a luxury<span>But one of the</span>necessities of life.</h3>
+        <p>The best way to get knowledge about anything is through a book.You cannot deny the fact that a book really is a man's best friend.<br>
+        You can never get bored or lonely if you have a good book.It takes you through a series of events and you are involved into the world described by the author. </p>
+        <a href="#" class="btn">shop now</a>
+    </div>
+</section>
+
+<!-- home section ends -->
+
+<!-- features section start  -->
+
+<section class="features" id="features">
+
+    <h1 class="heading"> our <span>features</span></h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <img src="feature6.jpg" alt="">
+            <h3>Library means the house of book</h3>
+            <p>Books are essential for life and they lead us to the right path.We can learn a lot from them.</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+
+        <div class="box">
+            <img src="feature2.jpg" alt="">
+            <h3>free delivery</h3>
+            <p>Order from home and you will get free delivery.</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+
+        <div class="box">
+            <img src="feature3.jpg" alt="">
+            <img src="feature4.jpg" alt="">
+            <img src="feature5.jpg" alt="">
+            <h3>easy payment</h3>
+            <p>Pay online and cash will also work.</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+    </div>
+</section>
+
+<!-- features section ends  -->
+
+<!-- Type Of Book section starts  -->
+
+<section class="TypeOfBook" id="TypeOfBook">
+
+    <h1 class="heading"> our <span>TypeOfBook</span></h1>
+
+    <div class="swiper TypeOfBook-slider">
+
+        <div class="swiper wrapper">
+
+            <div class="swiper-slide box">
+                <img src="typebook1.webp" alt="">
+                <h3>can we be strangers again ?</h3>
+                <div class="price">91/-</div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="typebook2.webp" alt="">
+                <h3>Good vibes , Good life</h3>
+                <div class="price">105/-</div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="typebook3.webp" alt="">
+                <h3>Think and grow life</h3>
+                <div class="price">118/-</div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="typebook4.webp" alt="">
+                <h3>Constitution of India</h3>
+                <div class="price">282/-</div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="swiper TypeOfBook-slider">
+   
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide box">
+                <img src="typebook5.webp" alt="">
+                <h3>Yajurved</h3>
+                <div class="price">280/-</div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="typebook6.webp" alt="">
+                <h3>The question is the answer</h3>
+                <div class="price">101/-</div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="typebook7.webp" alt="">
+                <h3>Love like tea</h3>
+                <div class="price">118/-</div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="typebook8.webp" alt="">
+                <h3>Computer Knowledge</h3>
+                <div class="price">190/-</div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Type Of Book section ends  -->
+
+<!-- categories section starts  -->
+
+<section class="categories" id="categories">
+
+    <h1 class="heading">Book <span>categories</span></h1>
+
+    <div class="box">
+        <img src="categori1.jpg" alt="">
+        <h3>English Books</h3>
+        <p>upto 40% off</p>
+        <a href="#" class="btn">order now</a>
+    </div>
+
+    <div class="box">
+        <img src="categori2.jpg" alt="">
+        <h3>English Books</h3>
+        <p>upto 40% off</p>
+        <a href="#" class="btn">order now</a>
+    </div>
+
+    <div class="box">
+        <img src="categori3.webp" alt="">
+        <h3>English Books</h3>
+        <p>upto 40% off</p>
+        <a href="#" class="btn">order now</a>
+    </div>
+
+    <div class="box">
+        <img src="categori4.jpg" alt="">
+        <h3>English Books</h3>
+        <p>upto 40% off</p>
+        <a href="#" class="btn">order now</a>
+    </div>
+
+</section>
+
+<!-- categories section ends  -->
+
+<!-- review section starts  -->
+
+<section class="review" id="review">
+
+    <h1 class="heading">customer's <span>review</span></h1>
+
+    <div class="swiper review-slider">
+        <div class=" swiper-wrapper">
+
+            <div class="swiper-slider box">
+                <img src="review1.jpg" alt="">
+                <p>The human mind is vulnerable and negative, and one of the best remedies to prevent being prey to negative thought is a book.<br>
+                Books are an irreplaceable asset to humanity.Some even say that books are man's best friend.</p>
+                <h3>ayesha sen</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slider box">
+                <img src="review2.jpg" alt="">
+                <p>The human mind is vulnerable and negative, and one of the best remedies to prevent being prey to negative thought is a book.<br>
+                Books are an irreplaceable asset to humanity.Some even say that books are man's best friend.</p>
+                <h3>john deo</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slider box">
+                <img src="review3.jpg" alt="">
+                <p>The human mind is vulnerable and negative, and one of the best remedies to prevent being prey to negative thought is a book.<br>
+                Books are an irreplaceable asset to humanity.Some even say that books are man's best friend.</p>
+                <h3>olivia</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </div>
+
+            <div class="swiper-slider box">
+                <img src="review4.jpg" alt="">
+                <p>The human mind is vulnerable and negative, and one of the best remedies to prevent being prey to negative thought is a book.<br>
+                Books are an irreplaceable asset to humanity.Some even say that books are man's best friend.</p>
+                <h3>bai</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- review section ends  -->
+<!-- blogs section starts  -->
+
+<section class="Blogs" id="Blogs">
+
+    <h1 class="heading">our <span>Blogs</span></h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <img src="Blog1.jpg" alt="">
+            <div class="content">
+                <div class="icons">
+                    <a href="#"> <i class="fas fa-user"></i>by user</a>
+                    <a href="#"> <i class="fas fa-calender"></i>1st july, 2025</a>
+                </div>
+                <h3>A treasure trove of words and books Library</h3>
+                <p>Libraries are essential institutions that play a crucial role in education and society. They serve as repositories of knowledge,<br> offering access to a vast array of books, journals, and other resources. Libraries are not just buildings filled with books;<br> they are gateways to learning and enlightenment.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="Blog2.jpg" alt="">
+            <div class="content">
+                <div class="icons">
+                    <a href="#"> <i class="fas fa-user"></i>by user</a>
+                    <a href="#"> <i class="fas fa-calender"></i>1st july, 2025</a>
+                </div>
+                <h3>A treasure trove of words and books Library</h3>
+                <p>Libraries are essential institutions that play a crucial role in education and society. They serve as repositories of knowledge,<br> offering access to a vast array of books, journals, and other resources. Libraries are not just buildings filled with books;<br> they are gateways to learning and enlightenment.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="Blog3.jpg" alt="">
+            <div class="content">
+                <div class="icons">
+                    <a href="#"> <i class="fas fa-user"></i>by user</a>
+                    <a href="#"> <i class="fas fa-calender"></i>1st july, 2025</a>
+                </div>
+                <h3>A treasure trove of words and books Library</h3>
+                <p>Libraries are essential institutions that play a crucial role in education and society. They serve as repositories of knowledge,<br> offering access to a vast array of books, journals, and other resources. Libraries are not just buildings filled with books;<br> they are gateways to learning and enlightenment.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- blogs section ends  -->
+<!-- footer section start -->
+
+<section class="footer">
+    
+    <div class="box-container">
+
+        <div class="box">
+            <h3>StarSky <i class="fas fa-book-logo"></i></h3>
+            <p>The StarSky Library has a huge collection of books,including books for fun,books for knowledge,and books for us to learn something from.</p>
+            <div class="share">
+                <a href="#" class="fab fa-facebook-f"></a>
+                <a href="#" class="fab fa-twitter-f"></a>
+                <a href="#" class="fab fa-instagram-f"></a>
+                <a href="#" class="fab fa-linkedin-f"></a>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3>contact info</h3>
+            <a href="#" class="links"> <i class="fas fa-phone"></i>+1234 567891</a>
+            <a href="#" class="links"> <i class="fas fa-phone"></i>+111 222 4444</a>
+            <a href="#" class="links"> <i class="fas fa-envelope"></i>missmitubalas@gmail.com</a>
+            <a href="#" class="links"> <i class="fas fa-map-market-alt"></i>ahmdabad,india-380001</a>
+
+        </div>
+
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="#" class="links"> <i class="fas fa-arrow-right"></i> home </a>
+            <a href="#" class="links"> <i class="fas fa-arrow-right"></i> feature </a>
+            <a href="#" class="links"> <i class="fas fa-arrow-right"></i> TypeOfBook </a>
+            <a href="#" class="links"> <i class="fas fa-arrow-right"></i>categories </a>
+            <a href="#" class="links"> <i class="fas fa-arrow-right"></i> review </a>
+            <a href="#" class="links"> <i class="fas fa-arrow-right"></i> blogs </a>
+
+        </div>
+
+        <div class="box">
+            <h3>newsletter</h3>
+            <p>subscribe for latest updates</p>
+            <input type="email" placeholder="your email" class="email">
+            <input type="submit" value="subscribe" class="btn">
+            <img src="payment.avif" class="payment-img" alt="">
+        </div>
+    </div>
+
+    <div class="credit">created by <span>Miss M R Balas</span> | all rights reserved</div>
+</section>
+
+<!-- footer section ends  -->
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- custom js file link -->
+<script src="js/H,C,JS.js"></script>
+</body>
+</html>
